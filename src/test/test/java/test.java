@@ -11,5 +11,6 @@ public class test {
         // ft/setup from dev
         // test was deleted
         System.out.println("Placeholder included successfully");
+        System.out.println("Placeholder modified successfully");
     }
 }
